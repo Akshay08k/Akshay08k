@@ -1,27 +1,32 @@
-# 💫 About Me:
+# Akshay Komale
 
-👯 **I’m looking to collaborate on:** <br>Fullstack projects<br><br>🌱 **I’m currently learning:** <br>Machile Learning , Low Level Coding<br><br>💬 **Ask me about:** <br>JavaScript, React, Node.js, and any general software development questions.<br><br>
+Software engineer based in India building full-stack systems, developer tools, and cross-platform apps. Currently going deeper into **machine learning** and **low-level programming**.
 
-## 🌐 Socials:
-
-[![Twitter](https://img.shields.io/badge/twitter-0077B5?style=for-the-badge&logo=x&logoColor=black)](https://twitter.com/akshay_komale)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay_komale) 
-[![leetcode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/akshay_komale/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/akshay_komale)
-
-
-# 💻 Tech Stack:
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![POSTman](https://img.shields.io/badge/postman-FFA500?style=for-the-badge&logo=postman&logoColor=black) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![bootstarp](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![DOTNET](https://img.shields.io/badge/.NET-6C7CDC?style=for-the-badge&logo=.NET&logoColor=Blue)
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=akshay08k&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=akshay08k&theme=dark&hide_border=false)<br/>
+[Portfolio](https://akshaykomale.tech/) · [LinkedIn](https://linkedin.com/in/akshay_komale) · [X](https://twitter.com/akshay_komale) · [LeetCode](https://leetcode.com/u/akshay_komale/) · [Instagram](https://www.instagram.com/akshay_komale)
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=akshay08k&icon=0&color=0)](https://visitcount.itsvg.in)
+### Selected Work
+
+- **[PR-Review-Engine](https://github.com/Akshay08k/PR-Review-Engine)** — Evidence-based pull request decision-support engine built in TypeScript. Separates **repository intelligence** (incremental indexing of symbols, imports, references, and execution paths) from a diff-first **context engine** to pair deterministic checks with traceable analysis for human reviewers.
+- **[LAN PULSE (`video-calling-offline`)](https://github.com/Akshay08k/video-calling-offline)** — Offline local-network (LAN / Wi-Fi) group video calling app built on a **Mediasoup SFU** architecture with zero cloud or internet dependency. Uses constant-upload SFU routing instead of N−1 mesh connections.
+- **[askiLang](https://github.com/Akshay08k/askiLang)** — Lightweight custom scripting language implemented in **C++**, built to explore parsing, script execution, and modular language-runtime design.
+- **[FinFlow (`Expense-tracker`)](https://github.com/Akshay08k/Expense-tracker)** — Offline-first personal finance app built with **Flutter / Dart** that treats Excel (`.xlsx`) workbooks and Google Sheets as a living, zero-cost real-time database instead of relying on proprietary cloud storage.
+- **[ThinkSync](https://github.com/Akshay08k/ThinkSync)** ([live](https://think-sync-ecru.vercel.app)) — Multi-service AI collaboration platform combining a **Flask / scikit-learn** recommendation and moderation service, a **Node.js / Express / Prisma / Socket.IO** backend for REST and real-time messaging, and a **React** client.
+
+---
+
+### Focus & Stack
+
+- **Languages:** TypeScript, JavaScript, Python, C++, Dart, PHP
+- **Web & Mobile:** React, React Router, Next.js, Flutter, Tailwind CSS, Bootstrap, HTML/CSS
+- **Backend & Data:** Node.js, Express, Prisma, Flask, .NET, Socket.IO, WebRTC / Mediasoup, MongoDB, MySQL
+- **Tooling & Systems:** Linux, Git, Postman
+
+---
+
+### Currently
+
+- Learning **machine learning** and **low-level systems** fundamentals.
+- Open to collaborating on **full-stack** and **developer-tooling** projects.
+- Always happy to discuss JavaScript, TypeScript, React, Node.js, or software engineering in general.
